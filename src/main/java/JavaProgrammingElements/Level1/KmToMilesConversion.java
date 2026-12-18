@@ -1,13 +1,17 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 3: Write a program to convert a distance of
+10.8 kilometers into miles.
 
-Problem Description:
-Write a program to convert a distance of 10.8 kilometers
-into miles using the given conversion factor.
+Hint =>
+1. Create a variable distanceInKm and assign 10.8.
+2. Create a variable to store the conversion factor.
+3. Calculate the distance in miles using the given factor.
+4. Display the distance in kilometers and miles.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create DistanceConversion class to convert kilometers into miles

@@ -1,14 +1,20 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 12: Write a program to take the base and height
+of a triangle as user input and calculate its area
+in square centimeters and square inches.
 
-Problem Description:
-Write a program to take the base and height of a triangle
-as user input in centimeters and calculate its area in
-square centimeters and square inches.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the base and height of the triangle in centimeters.
+3. Calculate areaInCm using the formula 0.5 * base * height.
+4. Convert areaInCm into square inches by dividing it
+   by (cmPerInch * cmPerInch).
+5. Display the area in square centimeters and square inches.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

@@ -1,13 +1,17 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 2: Write a program to calculate Sam's average percentage
+marks in Mathematics, Physics and Chemistry.
 
-Problem Description:
-Write a program to calculate Sam's average percentage marks
-in Physics, Chemistry, and Mathematics.
+Hint =>
+1. Create variables to store Sam's marks in all three subjects.
+2. Calculate the total marks obtained and maximum possible marks.
+3. Calculate the average percentage using the total marks.
+4. Display Sam's average percentage marks.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create AverageMarks class to calculate average PCM marks

@@ -1,14 +1,18 @@
 package JavaProgrammingElements.Level1;
 
- /*
-[Swara Bhavsar]: Level 1 questions
+/*
+Problem 6: Write a program to calculate the discount amount
+and final discounted university fee for a course costing
+INR 125000 with a discount of 10%.
 
-Problem Description:
-Write a program to calculate the discount amount and final
-discounted fee for a university course costing INR 125000
-with a discount of 10%.
+Hint =>
+1. Create variables fee and discountPercent.
+2. Calculate discount using (fee * discountPercent) / 100.
+3. Calculate discountedFee by subtracting discount from fee.
+4. Display the discount amount and final discounted fee.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create FeeDiscount class to calculate discount and final fee

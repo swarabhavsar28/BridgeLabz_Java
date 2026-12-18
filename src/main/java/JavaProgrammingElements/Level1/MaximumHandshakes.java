@@ -1,14 +1,20 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 16: Write a program to calculate the maximum number
+of possible handshakes among N students, assuming every
+student shakes hands with every other student exactly once.
 
-Problem Description:
-Write a program to take the number of students as user input
-and calculate the maximum number of possible handshakes
-assuming each student shakes hands with every other student once.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the number of students.
+3. Create a variable pairSize and assign 2.
+4. Calculate maximumHandshakes using the formula
+   (numberOfStudents * (numberOfStudents - 1)) / pairSize.
+5. Display the maximum number of possible handshakes.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

@@ -1,14 +1,20 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 10: Write a program to take height in centimeters
+as user input and convert it into feet and inches.
 
-Problem Description:
-Write a program to take height in centimeters as user input
-and convert it into feet and inches using the conversion
-factors 1 foot = 12 inches and 1 inch = 2.54 centimeters.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the height in centimeters.
+3. Create variables for conversion factors:
+   1 foot = 12 inches and 1 inch = 2.54 centimeters.
+4. Calculate heightInInches by dividing height by cmPerInch.
+5. Calculate heightInFeet by dividing heightInInches by inchesPerFoot.
+6. Display the height in centimeters, feet and inches.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

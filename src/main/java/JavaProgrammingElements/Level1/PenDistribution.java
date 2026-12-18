@@ -1,14 +1,17 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 5: Write a program to distribute 14 pens equally
+among 3 students and calculate the remaining pens.
 
-Problem Description:
-Write a program to distribute 14 pens equally among 3 students
-and calculate the number of pens each student receives
-and the remaining undistributed pens.
+Hint =>
+1. Create variables totalPens and totalStudents.
+2. Calculate pensPerStudent using the division operator (/).
+3. Calculate remainingPens using the modulus operator (%).
+4. Display the pens distributed per student and remaining pens.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create PenDistribution class to calculate equal distribution of pens

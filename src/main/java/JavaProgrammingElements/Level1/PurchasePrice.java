@@ -1,14 +1,19 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 15: Write a program to take the unit price of
+an item and the quantity purchased as user input
+and calculate the total purchase price.
 
-Problem Description:
-Write a program to take the unit price of an item and
-the quantity to be purchased as user input and calculate
-the total purchase price.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the unit price of the item.
+3. Read the quantity of items purchased.
+4. Calculate totalPrice by multiplying unitPrice and quantity.
+5. Display the total purchase price, quantity and unit price.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

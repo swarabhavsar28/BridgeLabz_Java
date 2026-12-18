@@ -1,14 +1,18 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 8: Write a program to take distance in kilometers
+as user input and convert it into miles.
 
-Problem Description:
-Write a program to take distance in kilometers as user input
-and convert it into miles using the conversion formula
-1 mile = 1.6 kilometers.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Create a variable km and read the distance in kilometers.
+3. Create a variable kmPerMile and assign 1.6.
+4. Calculate miles by dividing km by kmPerMile.
+5. Display the converted distance in miles.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

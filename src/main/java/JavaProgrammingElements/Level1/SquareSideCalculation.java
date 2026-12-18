@@ -1,14 +1,18 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 13: Write a program to take the perimeter of a square
+as user input and calculate the length of its side.
 
-Problem Description:
-Write a program to take the perimeter of a square as user
-input and calculate the length of its side using the formula
-Side = Perimeter / 4.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the perimeter of the square.
+3. Create a variable numberOfSides and assign 4.
+4. Calculate the side length by dividing perimeter by numberOfSides.
+5. Display the side length and perimeter of the square.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

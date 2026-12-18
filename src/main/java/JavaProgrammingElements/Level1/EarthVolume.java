@@ -1,14 +1,20 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 7: Write a program to calculate the volume of Earth
+in cubic kilometers and cubic miles using Earth's radius
+of 6378 kilometers.
 
-Problem Description:
-Write a program to calculate the volume of Earth in cubic
-kilometers and cubic miles using the formula for the
-volume of a sphere and Earth's radius of 6378 km.
+Hint =>
+1. Create variables radiusKm, pi and kmPerMile.
+2. Convert the radius from kilometers into miles.
+3. Calculate Earth's volume in cubic kilometers using
+   the formula (4.0 / 3.0) * pi * radiusKm * radiusKm * radiusKm.
+4. Calculate Earth's volume in cubic miles using radiusMiles.
+5. Display the volume in cubic kilometers and cubic miles.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create EarthVolume class to calculate the volume of Earth

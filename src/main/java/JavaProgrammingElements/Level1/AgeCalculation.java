@@ -1,13 +1,17 @@
 package JavaProgrammingElements.Level1;
 
+
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 1: Write a program to calculate Harry's age if his
+birth year is 2000 and the current year is 2024.
 
-Problem Description:
-Write a program to calculate Harry's age if his birth year
-is 2000 and the current year is 2024.
+Hint =>
+1. Create variables name, birthYear and currentYear.
+2. Calculate age by subtracting birthYear from currentYear.
+3. Display Harry's age in the current year.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create AgeCalculation class to calculate Harry's age

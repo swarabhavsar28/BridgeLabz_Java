@@ -1,16 +1,21 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 14: Write a program to take distance in feet as user
+input and convert it into yards and miles.
 
-Problem Description:
-Write a program to take distance in feet as user input
-and convert it into yards and miles using the conversion
-factors 1 yard = 3 feet and 1 mile = 1760 yards.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the distance in feet.
+3. Create conversion factors feetPerYard = 3
+   and yardsPerMile = 1760.
+4. Calculate distanceInYards by dividing distanceInFeet by feetPerYard.
+5. Calculate distanceInMiles by dividing distanceInYards by yardsPerMile.
+6. Display the distance in feet, yards and miles.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
-
 import java.util.Scanner;
 
 // Create DistanceConversion class to convert feet into yards and miles

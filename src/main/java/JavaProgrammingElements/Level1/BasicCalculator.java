@@ -1,14 +1,21 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 11: Write a program to create a basic calculator
+that takes two floating-point numbers as user input and
+performs addition, subtraction, multiplication and division.
 
-Problem Description:
-Write a program to create a basic calculator that takes two
-floating-point numbers as user input and performs addition,
-subtraction, multiplication, and division.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read two double values number1 and number2.
+3. Calculate addition using the + operator.
+4. Calculate subtraction using the - operator.
+5. Calculate multiplication using the * operator.
+6. Calculate division using the / operator.
+7. Display the results of all four arithmetic operations.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

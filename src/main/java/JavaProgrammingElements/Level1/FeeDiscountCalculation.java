@@ -1,14 +1,19 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 9: Write a program to take the university course fee
+and discount percentage as user input and calculate
+the discount amount and final discounted fee.
 
-Problem Description:
-Write a program to take the student's course fee and university
-discount percentage as user input and calculate the discount
-amount and final discounted fee.
+Hint =>
+1. Create a Scanner object to take user input.
+2. Read the course fee and discount percentage from the user.
+3. Calculate discount using (fee * discountPercent) / 100.
+4. Calculate discountedFee by subtracting discount from fee.
+5. Display the discount amount and final discounted fee.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 import java.util.Scanner;

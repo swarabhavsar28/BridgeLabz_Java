@@ -1,13 +1,19 @@
 package JavaProgrammingElements.Level1;
 
 /*
-[Swara Bhavsar]: Level 1 questions
+Problem 4: Write a program to calculate the profit and
+profit percentage using a cost price of INR 129
+and a selling price of INR 191.
 
-Problem Description:
-Write a program to calculate the profit and profit percentage
-based on the cost price of INR 129 and selling price of INR 191.
+Hint =>
+1. Create variables costPrice and sellingPrice.
+2. Calculate profit by subtracting costPrice from sellingPrice.
+3. Calculate profitPercentage using (profit / costPrice) * 100.
+4. Display the cost price, selling price, profit and
+   profit percentage using a single print statement.
 
-Time Complexity: O(1)
+* Author: Swara Bhavsar
+* Date: 18.12.2026
 */
 
 // Create ProfitCalculation class to calculate profit and profit percentage
