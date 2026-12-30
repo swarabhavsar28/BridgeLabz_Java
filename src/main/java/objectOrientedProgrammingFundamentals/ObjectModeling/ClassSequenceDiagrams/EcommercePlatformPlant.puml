@@ -1,0 +1,27 @@
+@startuml
+
+class Customer {
+    - customerId : int
+    - customerName : String
+    + placeOrder() : Order
+}
+
+class Order {
+    - orderId : int
+    - orderDate : Date
+    - totalAmount : double
+    + addProduct(product : Product) : void
+    + calculateTotal() : double
+}
+
+class Product {
+    - productId : int
+    - productName : String
+    - price : double
+    + getProductDetails() : void
+}
+
+Customer "1" -- "0..*" Order : places
+Order "1" o-- "1..*" Product : contains
+
+@enduml

@@ -1,0 +1,26 @@
+@startuml
+
+class Hospital {
+    - hospitalName : String
+    + registerDoctor(doctor : Doctor) : void
+    + registerPatient(patient : Patient) : void
+}
+
+class Doctor {
+    - doctorId : int
+    - doctorName : String
+    + consult(patient : Patient) : void
+}
+
+class Patient {
+    - patientId : int
+    - patientName : String
+    + bookAppointment(doctor : Doctor) : void
+}
+
+Hospital "1" -- "0..*" Doctor : employs
+Hospital "1" -- "0..*" Patient : registers
+
+Doctor "0..*" -- "0..*" Patient : consults
+
+@enduml

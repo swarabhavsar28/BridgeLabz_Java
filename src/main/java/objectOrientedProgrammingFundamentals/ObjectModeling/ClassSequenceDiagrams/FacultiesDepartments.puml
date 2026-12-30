@@ -1,0 +1,24 @@
+@startuml
+
+class University {
+    - universityName : String
+    + addDepartment() : void
+    + addFaculty() : void
+}
+
+class Department {
+    - departmentName : String
+    + displayDepartment() : void
+}
+
+class Faculty {
+    - facultyId : int
+    - facultyName : String
+    + teach() : void
+}
+
+University "1" *-- "1..*" Department : owns
+University "1" o-- "0..*" Faculty : has
+Department "0..*" -- "0..*" Faculty : employs
+
+@enduml

@@ -1,0 +1,18 @@
+@startuml
+
+class Bank {
+    - bankName : String
+    + openAccount(customer : Customer) : void
+}
+
+class Customer {
+    - customerName : String
+    - accountNumber : String
+    - balance : double
+    + viewBalance() : double
+}
+
+Bank "1" -- "0..*" Customer : serves
+Customer "1" -- "1..*" Bank : holds accounts in
+
+@enduml

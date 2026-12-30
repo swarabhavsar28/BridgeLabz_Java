@@ -1,0 +1,24 @@
+@startuml
+
+class Student {
+    - studentId : int
+    - studentName : String
+    + enrollCourse(course : Course) : void
+}
+
+class Professor {
+    - professorId : int
+    - professorName : String
+    + assignProfessor(course : Course) : void
+}
+
+class Course {
+    - courseCode : String
+    - courseName : String
+    + displayCourseDetails() : void
+}
+
+Student "0..*" -- "0..*" Course : enrolls in
+Professor "0..*" -- "0..*" Course : teaches
+
+@enduml

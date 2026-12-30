@@ -1,0 +1,25 @@
+@startuml
+
+class School {
+    - schoolName : String
+    - students : ArrayList<Student>
+    + addStudent(student : Student) : void
+}
+
+class Student {
+    - studentId : int
+    - studentName : String
+    + enrollCourse(course : Course) : void
+    + viewCourses() : void
+}
+
+class Course {
+    - courseCode : String
+    - courseName : String
+    + viewStudents() : void
+}
+
+School "1" o-- "0..*" Student : has
+Student "0..*" -- "0..*" Course : enrolls in
+
+@enduml

@@ -1,0 +1,23 @@
+@startuml
+
+class Company {
+    - companyName : String
+    + addDepartment() : void
+    + removeCompany() : void
+}
+
+class Department {
+    - departmentName : String
+    + addEmployee() : void
+}
+
+class Employee {
+    - employeeId : int
+    - employeeName : String
+    + work() : void
+}
+
+Company "1" *-- "1..*" Department : owns
+Department "1" *-- "1..*" Employee : contains
+
+@enduml
